@@ -1,3 +1,13 @@
+# ÖNEMLİ BİLGİLENDİRME
+```
+merhabalar,
+
+anlık olarak kod VFS güncellemelerinden dolayı işe yaramıyor,
+github üzerinden daha güncellenmiş versiyonlara araştırarak erişebilirsiniz.
+
+teşekkürler!
+```
+
 # 🔍 Schengen Vize Randevu Takip Botu
 
 Bu bot, Schengen vizesi için randevu durumlarını otomatik olarak takip eder ve uygun randevular bulunduğunda Telegram üzerinden bildirim gönderir.
